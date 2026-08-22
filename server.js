@@ -20,7 +20,7 @@ app.use(express.json({ limit: "2mb" }));
 
 const PORT = process.env.PORT || 5000;
 const GROQ_API_KEY = process.env.GROQ_API_KEY;
-const GROQ_MODEL = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
+const GROQ_MODEL = process.env.GROQ_MODEL || "openai/gpt-oss-120b";
 // EXECUTOR: "compile-run" (local, no Docker/VPS needed, just needs compilers
 // installed on the host) or "piston" (self-hosted Piston instance via PISTON_URL)
 const EXECUTOR = process.env.EXECUTOR || "compile-run";
